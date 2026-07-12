@@ -21,7 +21,7 @@ https://pavsh1y2.github.io/first-landing-page/
 
 ## 📷 Preview
 
-Screenshot will be added later.
+![Project Preview](preview.png)
 
 ## 👨‍💻 Author
 
